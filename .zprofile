@@ -8,3 +8,7 @@ dbus-update-activation-environment --systemd \
 # Added by Toolbox App
 export PATH="$PATH:/home/chris/.local/share/JetBrains/Toolbox/scripts"
 
+
+
+# Added by Antigravity CLI installer
+export PATH="/home/chrisrebischke/.local/bin:$PATH"

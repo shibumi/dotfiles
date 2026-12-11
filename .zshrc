@@ -361,3 +361,7 @@ bindkey '^G' cdh
 
 # load $HOME/.zshrc.local to overwrite this zshrc
 [[ -r ${HOME}/.zshrc.local ]] && source ${HOME}/.zshrc.local
+
+
+# Added by Antigravity CLI installer
+export PATH="/home/chrisrebischke/.local/bin:$PATH"
