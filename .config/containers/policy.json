@@ -16,6 +16,11 @@
                     "type": "insecureAcceptAnything"
                 }
             ],
+            "docker.io/grafana/otel-lgtm": [
+                {
+                    "type": "insecureAcceptAnything"
+                }
+            ],
 	    "gcr.io": [
 		{
 		    "type": "insecureAcceptAnything"
